@@ -1,6 +1,6 @@
 ### Little freelance project backup for Armando's friend in 2018.
 
-Logo provided 04/2018. ~$500 for site; wild to think of now in 2026 because of amazing AI improvements. At the time, I wanted to practice with Foundation.
+Logo provided 04/2018. ~$250-$500 for site; wild to think of now in 2026 because of amazing AI improvements. At the time, I wanted to practice with Foundation.
 
 Part of 2026 end of year cleanup.
 
