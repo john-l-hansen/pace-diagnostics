@@ -1,4 +1,4 @@
-### Early freelance project backup for Armando's friend in 2018.
+### Little freelance project backup for Armando's friend in 2018.
 
 Part of 2026 cleanup.
 
