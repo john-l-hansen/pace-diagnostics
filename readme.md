@@ -1,6 +1,6 @@
 ### Early freelance project backup for Armando's friend in 2018.
 
-Part of 2026 cleanup (why do I keep so much on my desktop?!).
+Part of 2026 cleanup (why do I keep so much on my locally?) - app idea.
 
 # ZURB Template
 
