@@ -1,6 +1,8 @@
 ### Little freelance project backup for Armando's friend in 2018.
 
-Part of 2026 cleanup.
+Logo provided 04/2018 - ~$500 for site. Wild to think of now because amazing AI improvements.
+
+Part of 2026 end of year cleanup.
 
 # ZURB Template
 
