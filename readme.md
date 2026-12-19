@@ -1,6 +1,6 @@
 ### Little freelance project backup for Armando's friend in 2018.
 
-Initial email 02MAR26 (wow!) - $500 for site; wild to think of now in 2026 because of amazing AI improvements. At the time, I wanted to practice with Foundation.
+Initial email 02MAR18 (wow!) - $500 for site; wild to think of now in 2026 because of amazing AI improvements. At the time, I wanted to practice with Foundation.
 
 Part of 2026 end of year cleanup.
 
