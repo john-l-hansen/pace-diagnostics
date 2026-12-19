@@ -1,4 +1,4 @@
-### Freelance project from 2018 to help a friend of my Creative Director at the time.
+### Early freelance project
 
 # ZURB Template
 
