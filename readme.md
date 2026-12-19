@@ -1,4 +1,4 @@
-## Little freelance project from 2018 to help a a friend of my Creative Director at the time.
+## Little freelance project from 2018 to help a friend of my Creative Director at the time.
 
 # ZURB Template
 
