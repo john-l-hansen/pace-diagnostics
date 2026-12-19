@@ -1,3 +1,5 @@
+## Little freelance project from 2018 to help a a friend of my Creative Director at the time.
+
 # ZURB Template
 
 [![devDependency Status](https://david-dm.org/zurb/foundation-zurb-template/dev-status.svg)](https://david-dm.org/zurb/foundation-zurb-template#info=devDependencies)
