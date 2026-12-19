@@ -1,0 +1,278 @@
+@charset 'utf-8';
+
+@import "settings";
+@import "foundation";
+@import "motion-ui";
+
+@include foundation-global-styles;
+// @include foundation-grid;
+@include foundation-flex-grid;
+//
+@include foundation-xy-grid-classes;
+@include foundation-typography;
+@include foundation-button;
+@include foundation-forms;
+// @include foundation-range-input;
+// @include foundation-accordion;
+// @include foundation-accordion-menu;
+// @include foundation-badge;
+// @include foundation-breadcrumbs;
+// @include foundation-button-group;
+// @include foundation-callout;
+@include foundation-card;
+// @include foundation-close-button;
+@include foundation-menu;
+@include foundation-menu-icon;
+@include foundation-drilldown-menu;
+@include foundation-dropdown;
+@include foundation-dropdown-menu;
+// @include foundation-responsive-embed;
+// @include foundation-label;
+// @include foundation-media-object;
+// @include foundation-off-canvas;
+@include foundation-orbit;
+@include foundation-pagination;
+@include foundation-progress-bar;
+@include foundation-slider;
+@include foundation-sticky;
+@include foundation-reveal;
+@include foundation-switch;
+@include foundation-table;
+@include foundation-tabs;
+@include foundation-thumbnail;
+@include foundation-title-bar;
+@include foundation-tooltip;
+@include foundation-top-bar;
+@include foundation-visibility-classes;
+// @include foundation-float-classes;
+@include foundation-flex-classes;
+
+// @include foundation-prototype-classes;
+
+@include motion-ui-transitions;
+@include motion-ui-animations;
+
+// NAV FUOC FIX
+.no-js {
+  @include breakpoint(small only) {
+    .top-bar {
+      display: none;
+    }
+  }
+
+  @include breakpoint(medium) {
+    .title-bar {
+      display: none;
+    }
+  }
+}
+
+body {
+  font-family: "Nunito Sans", sans-serif;
+}
+
+h1 {
+  font-weight: 700;
+}
+
+h2 {
+  font-weight: 300;
+}
+
+.letter-space-title {
+  letter-spacing: 0.2rem;
+}
+
+.letter-space-position {
+  letter-spacing: 0.15rem;
+}
+
+// UTIITIES
+.parallax {
+  padding: 5em 0;
+  background: 50% 50% / cover no-repeat;
+  background-attachment: fixed;
+}
+
+.shadow-light {
+  box-shadow: 0 0 35px 0 rgba(0, 0, 0, 0.12);
+}
+
+// VARIABLES
+$green-primary: #17ba8f;
+$blue-primary: #174dba;
+$gray-light: #fafafa;
+$gradient-primary: linear-gradient(-64deg, #17ba8f 5%, #174dba 100%);
+
+// TOP BAR
+
+.menu-icon {
+  background-color: $blue-primary;
+}
+
+.title-bar {
+  background: white;
+}
+.brand-logo {
+  max-width: 100px;
+}
+.top-bar {
+  box-shadow: 0 0 15px 0 rgba(0, 0, 0, 0.12);
+}
+.top-bar,
+.top-bar ul {
+  background-color: white;
+}
+.dropdown.menu a {
+  color: rgba(0, 0, 0, 0.54);
+}
+.dropdown.menu a:hover {
+  color: #fafafa;
+}
+.menu a {
+  color: black;
+}
+.menu a:hover {
+  color: $blue-primary;
+}
+
+//   HERO SECTIONS
+.hero {
+  background-color: $blue-primary;
+  min-height: 65vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+#hero-home-01 {
+  background-image: url("/assets/img/img-hero-pace-01.jpg");
+}
+
+#hero-home-02 {
+  background-image: url("/assets/img/img-hero-pace-03.jpg");
+}
+
+#hero-mission {
+  background-image: url("/assets/img/img-hero-pace-02.jpg");
+}
+
+#hero-impact {
+  background-image: url("/assets/img/img-hero-pace-04.jpg");
+}
+
+#hero-team {
+  background-image: url("/assets/img/img-hero-pace-03.jpg");
+}
+
+// SPACING
+.padding-section {
+  padding: 4rem 0;
+}
+
+.padding-hero {
+  padding: 8rem 0;
+}
+
+.padding-sm {
+  padding: 3rem 0;
+}
+
+.padding-sm-all {
+  padding: 1rem;
+}
+
+.padding-xs-horizontal {
+  padding: 0 1rem;
+}
+
+.padding-top-xs {
+  padding-top: 1.5rem;
+}
+
+.padding-top-sm {
+  padding-top: 3rem;
+}
+
+// COLORS
+.gradient-blue-green {
+  background-image: linear-gradient(-64deg, #17ba8f 5%, #174dba 100%);
+}
+
+.text-white {
+  color: white;
+}
+
+// BACKGROUNDS
+
+.bg-gray {
+  background-color: $gray-light;
+}
+
+.bg-img-why {
+  background-color: $blue-primary;
+  background-image: url("http://johnhansen.info/pace-diagnostics/assets/img/home/img-bg-why.jpg");
+  background-size: cover;
+}
+
+// FOOTER
+#footer {
+  height: 60px;
+  background-image: linear-gradient(-64deg, #17ba8f 5%, #174dba 100%);
+  padding-top: 1rem;
+}
+
+// DESIGN ELEMENTS
+
+.highlight {
+  background-image: linear-gradient(-64deg, #17ba8f 5%, #174dba 100%);
+  height: 1rem;
+}
+
+// TEAM
+.avatar {
+  width: 7rem;
+}
+
+@keyframes Gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.gradient-animated {
+  color: #fff;
+  background: linear-gradient(-45deg, #17ba8f, #174dba, #17ba8f, #174dba);
+  background-size: 400% 400%;
+  -webkit-animation: Gradient 15s ease infinite;
+  -moz-animation: Gradient 15s ease infinite;
+  animation: Gradient 15s ease infinite;
+}
+
+.logo-mark {
+  width: 4rem;
+}
+
+.animate-fade-in {
+    @include mui-animation(fade);
+  }
+.fade-in {
+    animation-duration: 0.5s;
+  }
+  
+  .tweak-margin {
+    margin-top: .75rem;
+  }
+
+  .margin-top-sm {
+    margin-top: 3rem;
+  }
+
+  .margin-top-md {
+    margin-top: 5rem;
+  }

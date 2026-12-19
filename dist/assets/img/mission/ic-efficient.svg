@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="65" height="65" viewBox="0 0 65 65">
+  <g fill="none" fill-rule="evenodd">
+    <circle cx="32.5" cy="32.5" r="32.5" fill="#17BA8F"/>
+    <polygon fill="#FFF" fill-rule="nonzero" points="13.501 19.949 21.848 26.07 18.653 16.186 27.001 10.201 16.763 10.201 13.501 0 10.238 10.201 0 10.201 8.348 16.186 5.153 26.07" transform="translate(18 18)"/>
+  </g>
+</svg>

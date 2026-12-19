@@ -1,0 +1,153 @@
+<!-- TITLE BAR -->
+<div class="grid-container-fluid">
+        <div class="title-bar" data-responsive-toggle="menu" data-hide-for="medium">
+          <div class="title-bar-left align-middle">
+            <div class="title-bar-title ">
+              <a href="./index.html">
+                <img class="brand-logo" src="./assets/img/logo-pace.png" alt="Pace Diagnostics">
+              </a>
+            </div>
+          </div>
+          <div class="title-bar-right">
+            <button class="menu-icon" type="button" data-toggle="menu"></button>
+          </div>
+        </div>
+        <!-- SMALL TOP BAR -->
+        <div class="top-bar hide-for-medium" id="menu">
+          <ul class="vertical menu" data-responsive-menu="drilldown medium-dropdown" data-sticky data-sticky-container data-options="marginTop:0;">
+            
+              <li>
+                  {{#ifpage 'index'}}
+                  <strong><a href="./index.html" style="color: #174dba;">Home</a></strong>
+                  {{/ifpage}}
+                  {{#unlesspage 'index'}}
+                  <a href="./index.html">Home</a>
+                  {{/unlesspage}}
+                </li>
+  
+                {{#ifpage 'mission'}}
+                <li>
+                  <strong><a href="./mission.html" style="color: #174dba;">Mission</a></strong>
+                </li>
+                {{/ifpage}}
+                {{#unlesspage 'mission'}}
+                <li>
+                    <a href="./mission.html">Mission</a>
+                  </li>
+                {{/unlesspage}}
+  
+                {{#ifpage 'impact'}}
+                <li>
+                  <strong><a href="./impact.html" style="color: #174dba;">Impact</a></strong>
+                </li>
+                {{/ifpage}}
+                {{#unlesspage 'impact'}}
+                <li>
+                    <a href="./impact.html">Impact</a>
+                  </li>
+                {{/unlesspage}}
+  
+  
+              {{#ifpage 'team'}}
+                <li>
+                 <strong><a href="./team.html" style="color: #174dba;">Team</a></strong>
+                </li>
+                {{/ifpage}}
+  
+                {{#unlesspage 'team'}}
+  
+                <li>
+                    <a href="./team.html">Team</a>
+                </li>
+  
+                  {{/unlesspage}}
+                <li>
+                  <a href="#">Contact</a>
+                </li>
+
+                {{#ifpage 'contact'}}
+                <li>
+                 <strong><a href="./contact.html" style="color: #174dba;">Contact</a></strong>
+                </li>
+                {{/ifpage}}
+  
+                {{#unlesspage 'contact'}}
+                <li>
+                    <a href="./contact.html">Contact</a>
+                  </li>
+                {{/unlesspage}}
+
+          </ul>
+        </div>
+        <!-- MEDIUM AND UP TOP BAR -->
+        <div class="top-bar hide-for-small-only sticky" id="nav-primary" data-sticky data-sticky-container data-options="marginTop:0;">
+          <div class="top-bar-left">
+            <ul class="dropdown menu" data-dropdown-menu>
+              <a href="./index.html">
+                <img class="brand-logo" src="./assets/img/logo-pace.png" alt="Pace Diagnostics">
+              </a>
+            </ul>
+          </div>
+          <div class="top-bar-right">
+            <ul class="menu">
+
+              <li>
+                {{#ifpage 'index'}}
+                <strong><a href="./index.html" style="color: #174dba;">Home</a></strong>
+                {{/ifpage}}
+                {{#unlesspage 'index'}}
+                <a href="./index.html">Home</a>
+                {{/unlesspage}}
+              </li>
+
+              {{#ifpage 'mission'}}
+              <li>
+                <strong><a href="./mission.html" style="color: #174dba;">Mission</a></strong>
+              </li>
+              {{/ifpage}}
+              {{#unlesspage 'mission'}}
+              <li>
+                  <a href="./mission.html">Mission</a>
+                </li>
+              {{/unlesspage}}
+
+              {{#ifpage 'impact'}}
+              <li>
+                <strong><a href="./impact.html" style="color: #174dba;">Impact</a></strong>
+              </li>
+              {{/ifpage}}
+              {{#unlesspage 'impact'}}
+              <li>
+                  <a href="./impact.html">Impact</a>
+                </li>
+              {{/unlesspage}}
+
+            {{#ifpage 'team'}}
+              <li>
+               <strong><a href="./team.html" style="color: #174dba;">Team</a></strong>
+              </li>
+              {{/ifpage}}
+
+              {{#unlesspage 'team'}}
+
+              <li>
+                <a href="./team.html">Team</a>
+              </li>
+
+                {{/unlesspage}}
+              
+                {{#ifpage 'contact'}}
+                <li>
+                 <strong><a href="./contact.html" style="color: #174dba;">Contact</a></strong>
+                </li>
+                {{/ifpage}}
+  
+                {{#unlesspage 'contact'}}
+                <li>
+                    <a href="./contact.html">Contact</a>
+                  </li>
+                {{/unlesspage}}
+
+            </ul>
+          </div>
+        </div>
