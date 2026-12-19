@@ -1,4 +1,4 @@
-### Early freelance project
+### Early freelance project for Armando's friend in 2018.
 
 # ZURB Template
 
